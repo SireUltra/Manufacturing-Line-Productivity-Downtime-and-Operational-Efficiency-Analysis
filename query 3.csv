@@ -1,0 +1,62 @@
+Batch,downtime_factor,downtime_minutes,Factor,Description,Operator_Error
+422111,2,60,2,"Batch change",Yes
+422112,2,20,2,"Batch change",Yes
+422113,2,50,2,"Batch change",Yes
+422117,2,10,2,"Batch change",Yes
+422130,2,20,2,"Batch change",Yes
+422138,3,20,3,"Labeling error",No
+422145,3,22,3,"Labeling error",No
+422114,4,25,4,"Inventory shortage",No
+422119,4,25,4,"Inventory shortage",No
+422120,4,20,4,"Inventory shortage",No
+422123,4,43,4,"Inventory shortage",No
+422131,4,20,4,"Inventory shortage",No
+422135,4,30,4,"Inventory shortage",No
+422139,4,20,4,"Inventory shortage",No
+422147,4,17,4,"Inventory shortage",No
+422148,4,25,4,"Inventory shortage",No
+422120,5,15,5,"Product spill",Yes
+422124,5,20,5,"Product spill",Yes
+422128,5,22,5,"Product spill",Yes
+422114,6,15,6,"Machine adjustment",Yes
+422117,6,5,6,"Machine adjustment",Yes
+422118,6,14,6,"Machine adjustment",Yes
+422124,6,20,6,"Machine adjustment",Yes
+422127,6,23,6,"Machine adjustment",Yes
+422139,6,15,6,"Machine adjustment",Yes
+422140,6,50,6,"Machine adjustment",Yes
+422142,6,30,6,"Machine adjustment",Yes
+422143,6,40,6,"Machine adjustment",Yes
+422144,6,30,6,"Machine adjustment",Yes
+422146,6,30,6,"Machine adjustment",Yes
+422147,6,60,6,"Machine adjustment",Yes
+422111,7,15,7,"Machine failure",No
+422118,7,16,7,"Machine failure",No
+422121,7,15,7,"Machine failure",No
+422122,7,25,7,"Machine failure",No
+422123,7,30,7,"Machine failure",No
+422128,7,30,7,"Machine failure",No
+422133,7,20,7,"Machine failure",No
+422134,7,30,7,"Machine failure",No
+422143,7,18,7,"Machine failure",No
+422146,7,25,7,"Machine failure",No
+422147,7,30,7,"Machine failure",No
+422112,8,20,8,"Batch coding error",Yes
+422126,8,44,8,"Batch coding error",Yes
+422134,8,20,8,"Batch coding error",Yes
+422137,8,30,8,"Batch coding error",Yes
+422144,8,24,8,"Batch coding error",Yes
+422148,8,7,8,"Batch coding error",Yes
+422120,9,17,9,"Conveyor belt jam",No
+422115,10,24,10,"Calibration error",Yes
+422131,10,10,10,"Calibration error",Yes
+422137,10,15,10,"Calibration error",Yes
+422118,11,10,11,"Label switch",Yes
+422125,11,10,11,"Label switch",Yes
+422140,11,13,11,"Label switch",Yes
+422118,12,20,12,Other,No
+422125,12,10,12,Other,No
+422129,12,15,12,Other,No
+422135,12,15,12,Other,No
+422141,12,7,12,Other,No
+422146,12,7,12,Other,No
